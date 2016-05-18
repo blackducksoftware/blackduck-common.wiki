@@ -1,5 +1,10 @@
 ## Release Notes:
 
+### 1.3.4
+* Switched license to Apache 2.0
+* Split out integration tests
+* Expanded logging around cookies/headers
+
 ### 1.3.3
 * Updated validations
 
