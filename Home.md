@@ -1,5 +1,10 @@
 ## Release Notes:
 
+### 1.3.5
+* Updated License text and tag in pom.xml to Apache 2.0
+* Fixing issues with cookie handling
+* Cleaning up pom.xml
+* Updating Request logging
 ### 1.3.4
 * Switched license to Apache 2.0
 * Split out integration tests
