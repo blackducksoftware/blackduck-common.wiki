@@ -5,6 +5,7 @@
 * Fixing issues with cookie handling
 * Cleaning up pom.xml
 * Updating Request logging
+
 ### 1.3.4
 * Switched license to Apache 2.0
 * Split out integration tests
