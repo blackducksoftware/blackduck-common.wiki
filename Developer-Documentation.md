@@ -1,4 +1,4 @@
-## Packages
+## Package Structure
 
 * com.blackducksoftware.integration.hub.**api**: services corresponding to Hub API endpoints.
 * com.blackducksoftware.integration.hub.**dataservices.thing**: services related to "thing" (getting/updating/etc. things from Hub).
